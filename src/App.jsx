@@ -8,7 +8,7 @@ export default function App() {
   return (
     <div onCopy={blockClipboard} onCut={blockClipboard}>
       <MotionConfig reducedMotion="user">
-        <BrowserRouter>
+        <BrowserRouter basename={import.meta.env.BASE_URL}>
           <Routes>
             <Route
               path="/*"

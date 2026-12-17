@@ -18,5 +18,4 @@ export const portfolio = {
   { id: 'project-gameplay', slug: 'gameplay-prototyping', title: 'Gameplay Prototyping', category: 'Gameplay', description: 'Thanks for stopping by. This is where I’ll share the gameplay ideas I explore at SRG Studio and how they grow from an early concept into a playable prototype. As each piece is ready to show, I’ll add its goals, the choices made along the way, and images of the result.', technologies: [], is_featured: true, is_visible: true, status: 'published', project_images: [] },
   { id: 'project-worlds', slug: '3d-world-building', title: '3D World Building', category: '3D & level design', description: 'Thanks for taking a look. This page will bring together selected 3D art and level design work from SRG Studio. I’ll add the context behind each piece, the ideas that shaped its space, and images as they’re ready to share.', technologies: [], is_featured: false, is_visible: true, status: 'published', project_images: [] }
  ],
- gallery: [], social: []
 };
