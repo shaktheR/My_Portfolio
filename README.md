@@ -11,6 +11,6 @@ npm run dev
 
 ## Personalize the content
 
-Edit `src/data/portfolio.js` to update your name, introduction, skills, projects, and contact details. Add project images to `public/` and refer to them with paths such as `/project-one.jpg`.
+Edit `src/data/portfolio.js` to update your name, introduction, skills, projects, and contact details. Add project images to `public/`. The profile photo is `public/profile.jpg`.
 
-Build the static site with `npm run build`; the output is in `dist/` and can be hosted on any static web host.
+Build the static site with `npm run build`; the output is in `dist/`. GitHub Pages deploys automatically when changes are pushed to `main`. The build creates a `404.html` fallback so project links also work when opened or refreshed directly.

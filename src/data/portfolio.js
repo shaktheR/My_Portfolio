@@ -1,5 +1,5 @@
 export const portfolio = {
- profile: { full_name: 'Shakthe R', title: 'Web & Game Developer · SRG Studio', intro: 'I create interactive games and 3D work, and design and manage studio applications.', photo_url: `${import.meta.env.BASE_URL}My%20Photo%201.jpg`, location: 'Tamil Nadu' },
+ profile: { full_name: 'Shakthe R', title: 'Web & Game Developer · SRG Studio', intro: 'I create interactive games and 3D work, and design and manage studio applications.', photo_url: `${import.meta.env.BASE_URL}profile.jpg`, location: 'Tamil Nadu' },
  about: { heading: 'I build for the web and for play.', paragraphs: ['I’m Shakthe, a web and game developer at SRG Studio (SquadRoundGames). Alongside game development and 3D art, I design and manage studio applications.', 'I enjoy shaping an idea into an experience people can explore and use. Gameplay prototyping, 3D art, and level design let me work across both the creative and practical sides of making things.'], interests: ['Web development', 'Studio application design', 'Game development'] },
  settings: { site_title: 'Shakthe R — Web & Game Developer', meta_description: 'Shakthe R is a web and game developer at SRG Studio (SquadRoundGames), also designing and managing studio applications.', footer_text: 'Web & game development · SRG Studio', copyright_text: '© 2026 Shakthe R' },
  studio: {},
